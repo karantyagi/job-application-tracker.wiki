@@ -7,3 +7,4 @@
   - user updates the complete row as it is
   - user overwrites something but that text matches exactly to something in the highlighted corpus
   - user adds to empty column after auto fill
+7. "Seasons" option to partition rows of the main database
