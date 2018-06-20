@@ -11,3 +11,5 @@ User management, login, authentication, CRUD, search, single app, Heroku deploym
 <br/>https://www.youtube.com/watch?v=-gd73iczlS8&list=PL3vQyqzqjZ637sWpKvniMCxdqZhnMJC1d
 <br/>__7 hrs of content__
 
+https://www.sitepoint.com/deploy-rest-api-in-30-mins-mlab-heroku/
+
