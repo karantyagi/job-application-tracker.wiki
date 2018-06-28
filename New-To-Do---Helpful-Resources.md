@@ -1,4 +1,13 @@
 # `To Do`
+
+----
+
+## `Themes + UI`
+
+* Limited options (unpaid) : https://mdbootstrap.com/getting-started/
+* https://coursetro.com/posts/code/132/Material-Design-Bootstrap-4-and-Angular-5-Tutorial---MdBootstrap 
+* https://blog.bitsrc.io/11-angular-component-libraries-you-should-know-in-2018-e9f9c9d544ff
+
 1. Nav Bar and user module for login
 2. Host node.js server and frontend, combined on Heroku or Amazon AWS.
 
