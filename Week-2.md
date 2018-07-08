@@ -7,6 +7,19 @@
 
 ## `Karan`
 
-- deploy simple app;
-- forgot password;
-- admin
+- `register`
+- add client side validations to register
+- basic home page
+- basic login page
+- time to logout in navbar ??
+
+---
+
+- basic admin panel
+- forgot password feature;
+
+---
+
+- check admin dashboard - simple template
+- admin CRD new admins
+- admin updates his/her own profile
